@@ -5,6 +5,10 @@ Grep using the famous rg([ripgrep](https://github.com/BurntSushi/ripgrep))
 * easy to use just like using rg in the command line
 * take advantage of the fuzzy matching algorithm for a secondary filter 
 
+## Requirements
+
+ripgrep 0.10.0+
+
 ## Usage
 
 `:Leaderf rg -h`
