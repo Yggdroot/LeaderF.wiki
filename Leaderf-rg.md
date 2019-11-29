@@ -7,7 +7,7 @@ Grep using the famous rg([ripgrep](https://github.com/BurntSushi/ripgrep))
 
 ## Requirements
 
-ripgrep 0.10.0+
+* ripgrep 0.10.0+
 
 ## Usage
 
