@@ -1,4 +1,4 @@
-# Leaderf rg
+## About
 
 Grep using the famous rg([ripgrep](https://github.com/BurntSushi/ripgrep))
 * grep asynchronously
