@@ -1,8 +1,10 @@
 ## About
 
+Although LSP has been more and more popular in navigating through the project, it doesn't perform so good especially in large project, however GNU GLOBAL(gtags) can do the trick.
+
 ## Requirements
 
-* GNU GLOBAL version 6.6.3+
+* [GNU GLOBAL](https://www.gnu.org/software/global/download.html) version 6.6.3+
 
 ## Usage
 
@@ -121,4 +123,5 @@ noremap <leader>fp :<C-U><C-R>=printf("Leaderf gtags --previous %s", "")<CR><CR>
 ```
 ## Reference
 
-[GNU GLOBAL Tutorial](https://www.gnu.org/software/global/globaldoc_toc.html)
+* [GNU GLOBAL Tutorial](https://www.gnu.org/software/global/globaldoc_toc.html)
+* [`Leaderf gtags`：模糊匹配与最强静态符号索引工具的完美结合](https://zhuanlan.zhihu.com/p/64842373)
