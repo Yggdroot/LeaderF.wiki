@@ -2,7 +2,7 @@
 
 ## Requirements
 
-GNU GLOBAL version 6.6.3+
+* GNU GLOBAL version 6.6.3+
 
 ## Usage
 
