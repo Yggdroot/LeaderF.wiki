@@ -125,3 +125,5 @@ noremap <leader>fp :<C-U><C-R>=printf("Leaderf gtags --previous %s", "")<CR><CR>
 
 * [GNU GLOBAL Tutorial](https://www.gnu.org/software/global/globaldoc_toc.html)
 * [`Leaderf gtags`：模糊匹配与最强静态符号索引工具的完美结合](https://zhuanlan.zhihu.com/p/64842373)
+
+## Screenshots
