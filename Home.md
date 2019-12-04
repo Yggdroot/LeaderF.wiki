@@ -5,6 +5,10 @@
 * smart enough fuzzy matching algorithm
 * easy to write an extension
 
+## Preparation
+
+## Features
+
 ## Buildin subcommands
 * Leaderf file
 * Leaderf buffer
@@ -21,3 +25,4 @@
 * [Leaderf rg](https://github.com/Yggdroot/LeaderF/wiki/Leaderf-rg)
 * [Leaderf gtags](https://github.com/Yggdroot/LeaderF/wiki/Leaderf-gtags)
 
+## Easy to write extensions
