@@ -15,12 +15,12 @@ Grep using the famous rg([ripgrep](https://github.com/BurntSushi/ripgrep))
 ```
 usage: Leaderf[!] rg [-h] [-A <NUM>] [-B <NUM>] [-C <NUM>] [--context-separator <SEPARATOR>]
                      [-e <PATTERN>...] [-F] [-i] [-L] [-P] [-S] [-s] [-v] [-w] [-x] [--hidden]
-                     [--no-config] [--no-ignore] [--no-ignore-global] [--no-ignore-parent]
+                     [--heading] [--no-config] [--no-ignore] [--no-ignore-global] [--no-ignore-parent]
                      [--no-ignore-vcs] [--no-messages] [--no-pcre2-unicode] [-E <ENCODING>] [-M <NUM>]
-                     [-m <NUM>] [--max-depth <NUM>] [--max-filesize <NUM+SUFFIX?>]
-                     [--path-separator <SEPARATOR>] [--sort <SORTBY>] [--sortr <SORTBY>]
-                     [-f <PATTERNFILE>...] [-g <GLOB>...] [--iglob <GLOB>...] [--ignore-file <PATH>...]
-                     [--type-add <TYPE_SPEC>...] [-t <TYPE>...] [-T <TYPE>...]
+                     [-m <NUM>] [-U] [--multiline-dotall] [--max-depth <NUM>]
+                     [--max-filesize <NUM+SUFFIX?>] [--path-separator <SEPARATOR>] [--sort <SORTBY>]
+                     [--sortr <SORTBY>] [-f <PATTERNFILE>...] [-g <GLOB>...] [--iglob <GLOB>...]
+                     [--ignore-file <PATH>...] [--type-add <TYPE_SPEC>...] [-t <TYPE>...] [-T <TYPE>...]
                      [--current-buffer | --all-buffers] [--append] [--match-path] [--wd-mode <MODE>]
                      [--reverse] [--stayOpen] [--input <INPUT> | --cword]
                      [--top | --bottom | --left | --right | --belowright | --aboveleft | --fullScreen | --popup]
@@ -57,6 +57,8 @@ specific arguments:
   -x, --line-regexp     Only show matches surrounded by line boundaries.
   --hidden              Search hidden files and directories. By default, hidden files and directories are
                         skipped.
+  --heading             Prints the file path above clusters of matches from each file instead of printing
+                        the file path as a prefix for each matched line.
   --no-config           Never read configuration files. When this flag is present, rg will not respect
                         the RIPGREP_CONFIG_PATH environment variable.
   --no-ignore           Don't respect ignore files (.gitignore, .ignore, etc.). This implies --no-ignore-
@@ -75,6 +77,9 @@ specific arguments:
                         Don't print lines longer than this limit in bytes.
   -m <NUM>, --max-count <NUM>
                         Limit the number of matching lines per file searched to NUM.
+  -U, --multiline       Enable matching across multiple lines.
+  --multiline-dotall    This flag enables 'dot all' in your regex pattern, which causes '.' to match
+                        newlines when multiline searching is enabled.
   --max-depth <NUM>     Limit the depth of directory traversal to NUM levels beyond the paths given.
   --max-filesize <NUM+SUFFIX?>
                         Ignore files larger than NUM in size. This does not apply to directories.
