@@ -12,7 +12,7 @@ Grep using the famous rg([ripgrep](https://github.com/BurntSushi/ripgrep))
 
 ## Usage
 
-`:Leaderf rg -h`
+* `:Leaderf rg -h`
 ```
 usage: Leaderf[!] rg [-h] [-A <NUM>] [-B <NUM>] [-C <NUM>] [--context-separator <SEPARATOR>]
                      [-e <PATTERN>...] [-F] [-i] [-L] [-P] [-S] [-s] [-v] [-w] [-x] [--hidden]
@@ -143,11 +143,34 @@ common arguments:
 If [!] is given, enter normal mode directly.
 ```
 
-### Replace Mode
-This feature can be used for refactoring.
+* Normal mode command
 
-**usage**:  
-In normal mode, use the following commands:  
+  ```
+  <CR>/<double-click>/o : open file under cursor
+  x : open file under cursor in a horizontally split window
+  v : open file under cursor in a vertically split window
+  t : open file under cursor in a new tabpage
+  p : preview the result
+  d : delete the line under the cursor
+  Q : output result quickfix list
+  L : output result location list
+  i/<Tab> : switch to input mode
+  r : replace a pattern
+  w : apply the changes to buffer without saving
+  W : apply the changes to buffer and save
+  U : undo the last changes applied
+  q : quit
+  <F1> : toggle this help
+  ```
+
+## Find and replace in multiple files
+
+Some traditional methods of finding and replacing in multiple files in vim and be found  
+in https://jdhao.github.io/2020/03/14/nvim_search_replace_multiple_file/.
+
+By using `Leaderf rg`,  you can achieve your goal more easily.  
+Firstly, find some pattern, .e.g, `Leaderf! rg foo --bottom`,
+then in normal mode, use the following commands:  
 | Command | Description |
 | ------------- | ------------- |
 |**r**| replace a pattern|
@@ -160,25 +183,6 @@ If the buffer has been changed, `:w` and `:W` are the same as `w` and `W` in nor
 Command `:Undo` is the same as `U` in normal mode.  
 
 **PS**: popup mode in vim does not support this feature.
-
-### Normal mode command
-```
-<CR>/<double-click>/o : open file under cursor
-x : open file under cursor in a horizontally split window
-v : open file under cursor in a vertically split window
-t : open file under cursor in a new tabpage
-p : preview the result
-d : delete the line under the cursor
-Q : output result quickfix list
-L : output result location list
-i/<Tab> : switch to input mode
-r : replace a pattern
-w : apply the changes to buffer without saving
-W : apply the changes to buffer and save
-U : undo the last changes applied
-q : quit
-<F1> : toggle this help
-```
 
 ## Configuration examples
 
