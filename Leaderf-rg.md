@@ -4,7 +4,7 @@ Grep using the famous rg([ripgrep](https://github.com/BurntSushi/ripgrep))
 * grep asynchronously
 * easy to use just like using rg in the command line
 * take advantage of the fuzzy matching algorithm for a secondary filter 
-* search and replace in multiple files
+* find and replace in multiple files
 
 ## Requirements
 
