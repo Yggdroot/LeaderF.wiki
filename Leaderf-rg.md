@@ -160,6 +160,25 @@ Command `:Undo` is the same as `U` in normal mode.
 
 **PS**: popup mode in vim does not support this feature.
 
+### Normal mode command
+```
+<CR>/<double-click>/o : open file under cursor
+x : open file under cursor in a horizontally split window
+v : open file under cursor in a vertically split window
+t : open file under cursor in a new tabpage
+p : preview the result
+d : delete the line under the cursor
+Q : output result quickfix list
+L : output result location list
+i/<Tab> : switch to input mode
+r : replace a pattern
+w : apply the changes to buffer without saving
+W : apply the changes to buffer and save
+U : undo the last changes applied
+q : quit
+<F1> : toggle this help
+```
+
 ## Configuration examples
 
 ```vim
