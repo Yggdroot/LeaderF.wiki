@@ -142,6 +142,24 @@ common arguments:
 If [!] is given, enter normal mode directly.
 ```
 
+### Replace Mode
+This feature can be used for refactoring.
+
+**usage**:  
+In normal mode, use the following commands:  
+| Command | Description |
+| ------------- | ------------- |
+|**r**| replace a pattern|
+|**w**| apply the changes to buffer without saving|
+|**W**| apply the changes to buffer and save|
+|**U**| undo the last changes applied|
+|**u**| the builtin vim command.|
+
+If the buffer has been changed, `:w` and `:W` are the same as `w` and `W` in normal mode.  
+Command `:Undo` is the same as `U` in normal mode.  
+
+**PS**: popup mode in vim does not support this feature.
+
 ## Configuration examples
 
 ```vim
