@@ -194,6 +194,10 @@ let g:Lf_RgConfig = [
         \ "--hidden"
     \ ]
 
+let g:Lf_PreviewInPopup = 1
+" open the preview window automatically
+let g:Lf_PreviewResult = {'Rg': 1 }
+
 " search word under cursor, the pattern is treated as regex, and enter normal mode directly
 noremap <C-F> :<C-U><C-R>=printf("Leaderf! rg -e %s ", expand("<cword>"))<CR>
 
@@ -227,7 +231,7 @@ noremap <Leader>c :<C-U><C-R>=printf("Leaderf! rg -e %s -t cpp -g !*.hpp", expan
 ```
 ## Reference
 
-* [rg's regex syntax](https://docs.rs/regex/1.3.1/regex/#syntax)
+* [rg's regex syntax](https://docs.rs/regex/1.5.4/regex/#syntax)
 * [rg's glob syntax](https://docs.rs/globset/0.3.0/globset/#syntax)
 
 ## Screenshots
