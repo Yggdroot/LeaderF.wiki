@@ -165,7 +165,7 @@ If [!] is given, enter normal mode directly.
 
 ## Find and replace in multiple files
 
-Some traditional methods of finding and replacing in multiple files in vim and be found  
+Some traditional methods of finding and replacing in multiple files in vim can be found  
 in https://jdhao.github.io/2020/03/14/nvim_search_replace_multiple_file/.
 
 By using `Leaderf rg`,  you can achieve your goal more easily.  
