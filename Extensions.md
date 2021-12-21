@@ -1,3 +1,5 @@
+The guidelines of writing extension can be found [here](https://github.com/Yggdroot/LeaderF/wiki#easy-to-write-extensions).
+
 | Plugin name |	Author |	Summary      |
 | --------   | :-----:  | ----  |
 | [LeaderF-snippet](https://github.com/skywind3000/LeaderF-snippet)|[skywind3000](https://github.com/skywind3000)|This plugin provides an intuitive way to input snippets.|
