@@ -10,7 +10,7 @@ LeaderF is written in Python, it requires `:echo has("python")` or `:echo has("p
 * For vim, if `:echo has("python")` or `:echo has("python3")` is `0`, you should check:
   1. `vim --version | grep +python`  
 If there is no output, it indicates that vim is not compiled with python support.  
-Windows users can download vim from the [official release](https://www.ps3cfw.com/cool.php?item=81152470), where vim has already been compiled with python support.  
+Windows users can download vim from the [official release](https://github.com/vim/vim-win32-installer/releases), where vim has already been compiled with python support.  
 If you compile vim manually, `--enable-pythoninterp` and/or `--enable-python3interp` should be appended to `configure` when run `configure`.
   2. Is Python installed on the machine?
   3. Is Python 32bit or 64bit? It should be consistent with vim.
