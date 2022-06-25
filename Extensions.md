@@ -34,3 +34,4 @@ The guidelines of writing extension can be found [here](https://github.com/Yggdr
 | [LeaderF-DiffusateFile](https://github.com/DaSea/LeaderF-DiffusateFile)|[DaSea](https://github.com/DaSea) |Display doc, notes and open it!|
 | [LeaderF-changes](https://github.com/Yggdroot/LeaderF-changes)|[Yggdroot](https://github.com/Yggdroot) |Navigate the changes of vim.|
 | [LeaderF-marks](https://github.com/Yggdroot/LeaderF-marks)|[Yggdroot](https://github.com/Yggdroot) |Navigate the marks of vim.|
+| [LeaderF-gitlab](https://github.com/HaomingJu/LeaderF-gitlab)|[HaomingJu](https://github.com/HaomingJu) | Get gitlab merge requests and open the link directly |
