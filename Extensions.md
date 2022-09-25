@@ -36,3 +36,4 @@ The guidelines of writing extension can be found [here](https://github.com/Yggdr
 | [LeaderF-marks](https://github.com/Yggdroot/LeaderF-marks)|[Yggdroot](https://github.com/Yggdroot) |Navigate the marks of vim.|
 | [LeaderF-gitlab](https://github.com/HaomingJu/LeaderF-gitlab)|[HaomingJu](https://github.com/HaomingJu) | Get gitlab merge requests and open the link directly |
 | [LeaderF-folder](https://github.com/xbot/LeaderF-folder)|[xbot](https://github.com/xbot) | Open subfolders with your favorite file manager, NameOnly mode supported. |
+| [LeaderF-phpnamespace](https://github.com/xbot/LeaderF-phpnamespace)|[xbot](https://github.com/xbot) | Yet another PHP namespace resolver. |
