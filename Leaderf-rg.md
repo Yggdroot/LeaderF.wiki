@@ -192,10 +192,18 @@ then in normal mode, use the following commands:
 |**u**| the builtin vim command.|
 
 If the buffer has been changed, `:w` and `:W` are the same as `w` and `W` in normal mode.  
-Command `:Undo` is the same as `U` in normal mode.  
+Command `:Undo` is the same as `U` in normal mode.
+  
 ![](https://github.com/Yggdroot/Images/blob/master/leaderf/Leaderf_rg_1.gif)
 
 **PS**: popup mode in vim does not support this feature.
+
+## Live grep
+To enable the live grep mode for `Leaderf rg`, you simply need to add the option `--live`. Below is a demonstration of how to use it:
+
+![](https://github.com/Yggdroot/Images/blob/master/leaderf/Leaderf_rg_2.gif)
+
+`Leaderf rg --live` implies the `--fixed-strings` parameter, which means that each character input is treated as a literal value, rather than a regular expression. If you wish to perform a regular expression search, you can use the `Leaderf rg --live --no-fixed-strings` command. Furthermore, you can append other `Leaderf rg` parameters after `Leaderf rg --live` to conduct more refined searches. For instance, to exclude txt files from the search: `Leaderf rg --live -g!*.txt`.
 
 ## Configuration examples
 
