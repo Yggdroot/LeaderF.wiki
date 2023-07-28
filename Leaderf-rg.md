@@ -14,9 +14,6 @@ Grep using the famous rg([ripgrep](https://github.com/BurntSushi/ripgrep))
 
 * `:Leaderf rg -h`
 ```
-
-
-Messages maintainer: Bram Moolenaar <Bram@vim.org>
 usage: Leaderf[!] rg [-h] [-A <NUM>] [-B <NUM>] [-C <NUM>] [--context-separator <SEPARATOR>] [--crlf]
                      [-e <PATTERN>...] [-F | --no-fixed-strings] [-i] [-L] [-P] [-S] [-s] [-v] [-w] [-x]
                      [--binary] [--column] [--hidden] [--heading] [--no-config] [--no-ignore]
