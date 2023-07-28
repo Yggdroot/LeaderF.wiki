@@ -14,22 +14,27 @@ Grep using the famous rg([ripgrep](https://github.com/BurntSushi/ripgrep))
 
 * `:Leaderf rg -h`
 ```
-usage: Leaderf[!] rg [-h] [-A <NUM>] [-B <NUM>] [-C <NUM>] [--context-separator <SEPARATOR>]
-                     [-e <PATTERN>...] [-F] [-i] [-L] [-P] [-S] [-s] [-v] [-w] [-x] [--hidden]
-                     [--heading] [--no-config] [--no-ignore] [--no-ignore-global] [--no-ignore-parent]
-                     [--no-ignore-vcs] [--no-messages] [--no-pcre2-unicode] [-E <ENCODING>] [-M <NUM>]
-                     [-m <NUM>] [-U] [--multiline-dotall] [--max-depth <NUM>]
-                     [--max-filesize <NUM+SUFFIX?>] [--path-separator <SEPARATOR>] [--sort <SORTBY>]
-                     [--sortr <SORTBY>] [-f <PATTERNFILE>...] [-g <GLOB>...] [--iglob <GLOB>...]
-                     [--ignore-file <PATH>...] [--type-add <TYPE_SPEC>...] [-t <TYPE>...] [-T <TYPE>...]
-                     [--current-buffer | --all-buffers] [--append] [--match-path] [--wd-mode <MODE>]
-                     [--reverse] [--stayOpen] [--input <INPUT> | --cword]
+
+
+Messages maintainer: Bram Moolenaar <Bram@vim.org>
+usage: Leaderf[!] rg [-h] [-A <NUM>] [-B <NUM>] [-C <NUM>] [--context-separator <SEPARATOR>] [--crlf]
+                     [-e <PATTERN>...] [-F | --no-fixed-strings] [-i] [-L] [-P] [-S] [-s] [-v] [-w] [-x]
+                     [--binary] [--column] [--hidden] [--heading] [--no-config] [--no-ignore]
+                     [--no-ignore-global] [--no-ignore-parent] [--no-ignore-vcs] [--no-messages]
+                     [--no-pcre2-unicode] [-E <ENCODING>] [-M <NUM>] [-m <NUM>] [-U] [--multiline-dotall]
+                     [--max-depth <NUM>] [--max-filesize <NUM+SUFFIX?>] [--path-separator <SEPARATOR>]
+                     [--sort <SORTBY>] [--sortr <SORTBY>] [-f <PATTERNFILE>...] [-g <GLOB>...]
+                     [--iglob <GLOB>...] [--ignore-file <PATH>...] [--type-add <TYPE_SPEC>...]
+                     [-t <TYPE>...] [-T <TYPE>...] [--current-buffer | --all-buffers] [--append]
+                     [--match-path] [--wd-mode <MODE>] [--live] [--reverse] [--stayOpen]
+                     [--input <INPUT> | --cword]
                      [--top | --bottom | --left | --right | --belowright | --aboveleft | --fullScreen | --popup]
                      [--nameOnly | --fullPath | --fuzzy | --regexMode] [--nowrap] [--next | --previous]
-                     [--recall] [--popup-height <POPUP_HEIGHT>] [--popup-width <POPUP_WIDTH>]
-                     [<PATH> [<PATH> ...]]
+                     [--recall] [--popup-height <POPUP_HEIGHT>] [--popup-width <POPUP_WIDTH>] [--no-sort]
+                     [--case-insensitive] [--auto-preview | --no-auto-preview]
+                     [<PATH> ...]
 
-optional arguments:
+options:
   -h, --help            show this help message and exit
 
 specific arguments:
@@ -41,10 +46,12 @@ specific arguments:
                         Show NUM lines before and after each match.
   --context-separator <SEPARATOR>
                         The string used to separate non-contiguous context lines in the output.
+  --crlf                ripgrep will treat CRLF (' ') as a line terminator instead of just ' '.
   -e <PATTERN>..., --regexp <PATTERN>...
                         A pattern to search for. This option can be provided multiple times, where all
                         patterns given are searched.
   -F, --fixed-strings   Treat the pattern as a literal string instead of a regular expression.
+  --no-fixed-strings    Treat the pattern as a regular expression.
   -i, --ignore-case     Searches case insensitively.
   -L, --follow          Follow symbolic links while traversing directories.
   -P, --pcre2           When this flag is present, rg will use the PCRE2 regex engine instead of its
@@ -56,6 +63,9 @@ specific arguments:
   -w, --word-regexp     Only show matches surrounded by word boundaries. This is roughly equivalent to
                         putting \b before and after all of the search patterns.
   -x, --line-regexp     Only show matches surrounded by line boundaries.
+  --binary              Enabling this flag will cause ripgrep to search binary files.
+  --column              Show column numbers (1-based). This only shows the column numbers for the first
+                        match on each line.
   --hidden              Search hidden files and directories. By default, hidden files and directories are
                         skipped.
   --heading             Prints the file path above clusters of matches from each file instead of printing
@@ -113,6 +123,7 @@ specific arguments:
   --match-path          Match the file path when fuzzy searching.
   --wd-mode <MODE>      Specify the working directory mode, value has the same meaning as
                         g:Lf_WorkingDirectoryMode.
+  --live                Perform the so called live grep. This option implies `-F`
 
 common arguments:
   --reverse             show results in bottom-up order
@@ -139,6 +150,10 @@ common arguments:
                         specifies the maximum height of popup window, only available in popup mode.
   --popup-width <POPUP_WIDTH>
                         specifies the width of popup window, only available in popup mode.
+  --no-sort             do not sort the result.
+  --case-insensitive    fuzzy search case insensitively.
+  --auto-preview        open preview window automatically.
+  --no-auto-preview     don't open preview window automatically.
 
 If [!] is given, enter normal mode directly.
 ```
