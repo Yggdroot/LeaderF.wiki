@@ -194,7 +194,7 @@ then in normal mode, use the following commands:
 If the buffer has been changed, `:w` and `:W` are the same as `w` and `W` in normal mode.  
 Command `:Undo` is the same as `U` in normal mode.
   
-![](https://github.com/Yggdroot/Images/blob/master/leaderf/Leaderf_rg_1.gif)
+https://github.com/Yggdroot/LeaderF/assets/2705841/49dee5ca-decb-4cef-8359-fc954c69f36b
 
 **PS**: popup mode in vim does not support this feature.
 
