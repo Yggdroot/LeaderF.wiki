@@ -201,7 +201,7 @@ https://github.com/Yggdroot/LeaderF/assets/2705841/49dee5ca-decb-4cef-8359-fc954
 ## Live grep
 To enable the live grep mode for `Leaderf rg`, you simply need to add the option `--live`. Below is a demonstration of how to use it:
 
-![](https://github.com/Yggdroot/Images/blob/master/leaderf/Leaderf_rg_2.gif)
+https://github.com/Yggdroot/LeaderF/assets/2705841/0b4c567c-b8d5-4a04-b7fc-05823321700b
 
 `Leaderf rg --live` implies the `--fixed-strings` parameter, which means that each character input is treated as a literal value, rather than a regular expression. If you wish to perform a regular expression search, you can use the `Leaderf rg --live --no-fixed-strings` command. Furthermore, you can append other `Leaderf rg` parameters after `Leaderf rg --live` to conduct more refined searches. For instance, to exclude txt files from the search: `Leaderf rg --live -g!*.txt`.
 
