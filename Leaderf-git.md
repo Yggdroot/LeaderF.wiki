@@ -25,7 +25,7 @@
   `Leaderf git` is optimized for performance, handling large repositories with ease. Its asynchronous command execution and optimized algorithms ensure Git operations are executed swiftly and responsively.
 
 ## Features
-### Leaderf diff
+### Leaderf git diff
 
 ```help
 usage: Leaderf[!] git diff [-h] [--cached] [--directly | --explorer] [--position <POSITION>]
@@ -47,8 +47,33 @@ specific arguments:
   extra                 extra arguments of git diff
 ```
 
+* :Leaderf git diff
+
 https://github.com/Yggdroot/LeaderF/assets/2705841/530a6da6-4b20-4f3e-ba9f-c296e532a8a5
 
+You can fuzzy find a file to view the diffs. Use `:Leaderf git diff --recall` to resume the fuzzy search.  
+In the diff file, `]c` is used to jump to the next change, `[c` is used to jump to the previous change, `<CR>` is used to jump to the corresponding file to edit it.  
+To customize the shortcut keys, for example,
+```vim
+let g:Lf_GitKeyMap = {
+            \ 'previous_change': '<C-N>',
+            \ 'next_change': '<C-P>',
+            \ 'edit_file': 'e',
+            \ }
+```
 
+* :Leaderf git diff --side-by-side
+
+https://github.com/Yggdroot/LeaderF/assets/2705841/536720ee-b17f-4ca1-a8c7-432cb2d11814
+
+In the diff file, `]c` is used to jump to the next change, `[c` is used to jump to the previous change, `<CR>` is used to jump to the corresponding file to edit it.  
+To customize the shortcut keys, for example,
+```vim
+let g:Lf_GitKeyMap = {
+            \ 'previous_change': '<C-N>',
+            \ 'next_change': '<C-P>',
+            \ 'edit_file': 'e',
+            \ }
+```
 
 
