@@ -49,7 +49,8 @@ specific arguments:
 
 * :Leaderf git diff
 
-https://github.com/Yggdroot/LeaderF/assets/2705841/530a6da6-4b20-4f3e-ba9f-c296e532a8a5
+
+https://github.com/Yggdroot/LeaderF/assets/2705841/4917699b-b252-457a-aa23-047e119565ab
 
 You can fuzzy find a file to view the diffs. Use `:Leaderf git diff --recall` to resume the fuzzy search.  
 In the diff file, `]c` is used to jump to the next change, `[c` is used to jump to the previous change, `<CR>` is used to jump to the corresponding file to edit it.  
@@ -64,7 +65,7 @@ let g:Lf_GitKeyMap = {
 
 * :Leaderf git diff --side-by-side
 
-https://github.com/Yggdroot/LeaderF/assets/2705841/536720ee-b17f-4ca1-a8c7-432cb2d11814
+https://github.com/Yggdroot/LeaderF/assets/2705841/ddac58ce-036d-4949-9cf6-95d437e04818
 
 In the diff file, `]c` is used to jump to the next change, `[c` is used to jump to the previous change, `<CR>` is used to jump to the corresponding file to edit it.  
 To customize the shortcut keys, for example,
