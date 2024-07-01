@@ -25,4 +25,30 @@
   `Leaderf git` is optimized for performance, handling large repositories with ease. Its asynchronous command execution and optimized algorithms ensure Git operations are executed swiftly and responsively.
 
 ## Features
+### Leaderf diff
+
+```help
+usage: Leaderf[!] git diff [-h] [--cached] [--directly | --explorer] [--position <POSITION>]
+                           [--navigation-position <POSITION>] [-s | -u] [--current-file]
+                           [extra ...]
+options:
+  -h, --help            show this help message and exit
+specific arguments:
+  --cached, --staged    run 'git diff --cached'
+  --directly            output the diffs directly
+  --explorer            view changed files in a tree explorer
+  --position <POSITION>
+                        specifies the position of the diffs window
+  --navigation-position <POSITION>
+                        specifies the position of the navigation panel
+  -s, --side-by-side    show diffs in a side-by-side view
+  -u, --unified         show diffs in a unified view
+  --current-file        show diffs of current file
+  extra                 extra arguments of git diff
+```
+
+https://github.com/Yggdroot/LeaderF/assets/2705841/530a6da6-4b20-4f3e-ba9f-c296e532a8a5
+
+
+
 
