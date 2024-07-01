@@ -77,4 +77,13 @@ let g:Lf_GitKeyMap = {
             \ }
 ```
 
+* :Leaderf git diff --explorer
+
+https://github.com/Yggdroot/LeaderF/assets/2705841/a842e84c-9d4e-49bb-8c5f-121934329d37
+
+![image](https://github.com/Yggdroot/LeaderF/assets/2705841/be67751c-5bc9-4280-8382-26a51b994bb8)
+
+https://github.com/Yggdroot/LeaderF/assets/2705841/f9b94bc3-9601-410a-87b7-560a83dd5658
+
+
 
