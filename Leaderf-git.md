@@ -115,3 +115,10 @@ specific arguments:
 * :LeaderfGitSplitDiff
 
   It is a shortcut of `:Leaderf git diff --current-file --side-by-side`.
+
+* :Leaderf git diff [extra ...]
+
+  `[extra ...]` is arguments supported by the native `git diff` command.  
+  For example, `:Leaderf git diff <commit> <commit>` is equivalent to `git diff <commit> <commit>`, it's to view the changes between two arbitrary `<commit>`.  
+  For a more complete list of ways to spell `<commit>`, see "[SPECIFYING REVISIONS](https://git-scm.com/docs/gitrevisions#_specifying_revisions)" section in gitrevisions(7).
+
