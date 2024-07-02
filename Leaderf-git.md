@@ -122,3 +122,45 @@ specific arguments:
   For example, `:Leaderf git diff <commit> <commit>` is equivalent to `git diff <commit> <commit>`, it's to view the changes between two arbitrary `<commit>`.  
   For a more complete list of ways to spell `<commit>`, see "[SPECIFYING REVISIONS](https://git-scm.com/docs/gitrevisions#_specifying_revisions)" section in gitrevisions(7).
 
+### Leaderf git log
+
+```help
+usage: Leaderf[!] git log [-h] [--current-file] [--directly | --explorer] [--position <POSITION>]
+                          [--navigation-position <POSITION>] [-s | -u] [-n <number>] [--skip <number>]
+                          [--since <date>] [--until <date>] [--author <pattern>] [--committer <pattern>]
+                          [--no-merges] [--all] [--graph] [--reverse-order] [--find-copies-harder]
+                          [extra ...]
+options:
+  -h, --help            show this help message and exit
+specific arguments:
+  --current-file        show logs of current file
+  --directly            output the logs directly
+  --explorer            view changed files of one commit in a tree explorer
+  --position <POSITION>
+                        specifies the position of the logs window
+  --navigation-position <POSITION>
+                        specifies the position of the navigation panel
+  -s, --side-by-side    show diffs in a side-by-side view
+  -u, --unified         show diffs in a unified view
+  -n <number>, --max-count <number>
+                        Limit the number of commits to output.
+  --skip <number>       Skip number commits before starting to show the commit output.
+  --since <date>, --after <date>
+                        Show commits more recent than a specific date.
+  --until <date>, --before <date>
+                        Show commits older than a specific date.
+  --author <pattern>    Limit the commits output to ones with author header lines that match the
+                        specified pattern (regular expression).
+  --committer <pattern>
+                        Limit the commits output to ones with committer header lines that match the
+                        specified pattern (regular expression).
+  --no-merges           Do not print commits with more than one parent.
+  --all                 Pretend as if all the refs in refs/, along with HEAD, are listed on the command
+                        line as <commit>.
+  --graph               Draw a text-based graphical representation of the commit history on the left hand
+                        side of the output.
+  --reverse-order       Output the commits chosen to be shown in reverse order.
+  --find-copies-harder  This flag makes the command inspect unmodified files as candidates for the source
+                        of copy.
+  extra                 extra arguments of git log
+```
