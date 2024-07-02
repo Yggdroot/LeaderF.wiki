@@ -18,7 +18,7 @@
 
 * Intuitive Diff View
 
-  `Leaderf git` offers multiple viewing options for diffs, such as side-by-side comparisons and unified views. These features allow developers to quickly assess and understand code changes without delays, enhancing productivity during code reviews and troubleshooting.
+  `Leaderf git` offers multiple viewing options for changes, such as side-by-side comparisons and unified views. These features allow developers to quickly assess and understand code changes without delays, enhancing productivity during code reviews and troubleshooting.
 
 * High Performance
 
@@ -35,15 +35,15 @@ options:
   -h, --help            show this help message and exit
 specific arguments:
   --cached, --staged    run 'git diff --cached'
-  --directly            output the diffs directly
+  --directly            output the changes directly
   --explorer            view changed files in a tree explorer
   --position <POSITION>
-                        specifies the position of the diffs window
+                        specifies the position of the changes window
   --navigation-position <POSITION>
                         specifies the position of the navigation panel
-  -s, --side-by-side    show diffs in a side-by-side view
-  -u, --unified         show diffs in a unified view
-  --current-file        show diffs of current file
+  -s, --side-by-side    show changes in a side-by-side view
+  -u, --unified         show changes in a unified view
+  --current-file        show changes of current file
   extra                 extra arguments of git diff
 ```
 
@@ -53,7 +53,7 @@ specific arguments:
 
 * :Leaderf git diff
 
-  Fuzzy search a file to view the diffs.
+  Fuzzy search a file to view the changes.
 
   https://github.com/Yggdroot/LeaderF/assets/2705841/822a4692-9722-4523-b7dd-e6d50544d1b8
 
@@ -70,7 +70,7 @@ specific arguments:
 
 * :Leaderf git diff --side-by-side
 
-  Fuzzy search a file to view the diffs in a side-by-side view.
+  Fuzzy search a file to view the changes in a side-by-side view.
 
   https://github.com/Yggdroot/LeaderF/assets/2705841/dc3f118e-80d2-4bd3-980c-cc932071b39b
 
@@ -86,7 +86,7 @@ specific arguments:
 
 * :Leaderf git diff --explorer
 
-  Open an explorer tabpage to view the diffs. 
+  Open an explorer tabpage to view the changes. 
 
   https://github.com/Yggdroot/LeaderF/assets/2705841/c835a8c9-63bb-4200-8dab-2c694109e3a4
 
@@ -100,7 +100,7 @@ specific arguments:
 
 * :Leaderf git diff --explorer --unified
 
-  View the diffs in a unified view.
+  View the changes in a unified view.
 
   ![image](https://github.com/Yggdroot/LeaderF/assets/2705841/c176959f-2f18-4ad5-ac26-83b2c9537c1a)
 
@@ -140,8 +140,8 @@ specific arguments:
                         specifies the position of the logs window
   --navigation-position <POSITION>
                         specifies the position of the navigation panel
-  -s, --side-by-side    show diffs in a side-by-side view
-  -u, --unified         show diffs in a unified view
+  -s, --side-by-side    show changes in a side-by-side view
+  -u, --unified         show changes in a unified view
   -n <number>, --max-count <number>
                         Limit the number of commits to output.
   --skip <number>       Skip number commits before starting to show the commit output.
@@ -165,6 +165,25 @@ specific arguments:
   extra                 extra arguments of git log
 ```
 
+* :Leaderf git log --directly
+
+  It is the same as running `git log` in the command line.
+
+* :Leaderf git log
+
+  Fuzzy search a commit and view the changes.
+
+  https://github.com/Yggdroot/LeaderF/assets/2705841/040c8322-14f9-4cc6-a7c5-8696b6ad85e0
+
+* :Leaderf git log --explorer
+ 
+  Fuzzy search a commit and view the changes in an explorer tabpage.
+
+  https://github.com/Yggdroot/LeaderF/assets/2705841/d7168459-17f9-4af9-bf37-dc7386253f80
+
+
+
+
 ### Leaderf git blame
 
 ```help
@@ -179,3 +198,4 @@ specific arguments:
                         'default']
   --inline              Display inline git blame information.
 ```
+
