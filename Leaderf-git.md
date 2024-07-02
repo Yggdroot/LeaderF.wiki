@@ -112,4 +112,6 @@ specific arguments:
 
   https://github.com/Yggdroot/LeaderF/assets/2705841/2548e41f-f8c3-469a-91b7-6ae04b122e26
 
+* :LeaderfGitSplitDiff
 
+  It is a shortcut of `:Leaderf git diff --current-file --side-by-side`.
