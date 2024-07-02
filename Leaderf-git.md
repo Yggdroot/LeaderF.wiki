@@ -98,6 +98,9 @@ specific arguments:
 
   https://github.com/Yggdroot/LeaderF/assets/2705841/5c88e685-0a67-4008-b57f-7cf8c384dc9e
 
+  By default, the diff view is in `side-by-side` mode, so this command is the same as `:Leaderf git diff --explorer --side-by-side`.
+  To change the default diff view mode, `let g:Lf_GitDiffViewMode = 'unified'`, now this command is the same as `:Leaderf git diff --explorer --unified`. 
+
 * :Leaderf git diff --explorer --unified
 
   View the changes in a unified view.
