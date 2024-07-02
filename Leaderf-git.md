@@ -55,63 +55,61 @@ specific arguments:
 
   Fuzzy search a file to view the diffs.
 
-https://github.com/Yggdroot/LeaderF/assets/2705841/822a4692-9722-4523-b7dd-e6d50544d1b8
+  https://github.com/Yggdroot/LeaderF/assets/2705841/822a4692-9722-4523-b7dd-e6d50544d1b8
 
-Use `:Leaderf git diff --recall` to resume the fuzzy search.  
-In the diff file, `]c` is used to jump to the next change, `[c` is used to jump to the previous change, `<CR>` is used to jump to the corresponding file to edit it.  
-To customize the shortcut keys, for example,
-```vim
-let g:Lf_GitKeyMap = {
+  Use `:Leaderf git diff --recall` to resume the fuzzy search.  
+  In the diff file, `]c` is used to jump to the next change, `[c` is used to jump to the previous change, `<CR>` is used to jump to the corresponding file to edit it.  
+  To customize the shortcut keys, for example,
+  ```vim
+  let g:Lf_GitKeyMap = {
             \ 'previous_change': '<C-N>',
             \ 'next_change': '<C-P>',
             \ 'edit_file': 'e',
             \ }
-```
+  ```
 
 * :Leaderf git diff --side-by-side
 
   Fuzzy search a file to view the diffs in a side-by-side view.
 
-https://github.com/Yggdroot/LeaderF/assets/2705841/dc3f118e-80d2-4bd3-980c-cc932071b39b
+  https://github.com/Yggdroot/LeaderF/assets/2705841/dc3f118e-80d2-4bd3-980c-cc932071b39b
 
-In the diff file, `]c` is used to jump to the next change, `[c` is used to jump to the previous change, `<CR>` is used to jump to the corresponding file to edit it.  
-To customize the shortcut keys, for example,
-```vim
-let g:Lf_GitKeyMap = {
+  In the diff file, `]c` is used to jump to the next change, `[c` is used to jump to the previous change, `<CR>` is used to jump to the corresponding file to edit it.  
+  To customize the shortcut keys, for example,
+  ```vim
+  let g:Lf_GitKeyMap = {
             \ 'previous_change': '<C-N>',
             \ 'next_change': '<C-P>',
             \ 'edit_file': 'e',
             \ }
-```
+  ```
 
 * :Leaderf git diff --explorer
 
   Open an explorer tabpage to view the diffs. 
 
-https://github.com/Yggdroot/LeaderF/assets/2705841/c835a8c9-63bb-4200-8dab-2c694109e3a4
+  https://github.com/Yggdroot/LeaderF/assets/2705841/c835a8c9-63bb-4200-8dab-2c694109e3a4
 
-Press `<F1>` for help.
+  Press `<F1>` for help.
 
-![image](https://github.com/Yggdroot/LeaderF/assets/2705841/0367cf25-4887-4304-99f7-f08850f6b64c)
+  ![image](https://github.com/Yggdroot/LeaderF/assets/2705841/0367cf25-4887-4304-99f7-f08850f6b64c)
 
-In the navigation panel, type `f` to start a fuzzy search and type `F` to resume the previous fuzzy search.
+  In the navigation panel, type `f` to start a fuzzy search and type `F` to resume the previous fuzzy search.
 
-https://github.com/Yggdroot/LeaderF/assets/2705841/5c88e685-0a67-4008-b57f-7cf8c384dc9e
-
-
+  https://github.com/Yggdroot/LeaderF/assets/2705841/5c88e685-0a67-4008-b57f-7cf8c384dc9e
 
 * :Leaderf git diff --explorer --unified
 
   View the diffs in a unified view.
 
-![image](https://github.com/Yggdroot/LeaderF/assets/2705841/c176959f-2f18-4ad5-ac26-83b2c9537c1a)
+  ![image](https://github.com/Yggdroot/LeaderF/assets/2705841/c176959f-2f18-4ad5-ac26-83b2c9537c1a)
 
-To highlight the line numbers, `:let g:Lf_GitHightlightLineNumber=1`
+  To highlight the line numbers, `:let g:Lf_GitHightlightLineNumber=1`
 
-![image](https://github.com/Yggdroot/LeaderF/assets/2705841/f49d66d5-fb53-45a4-958d-c7cbed631d09)
+  ![image](https://github.com/Yggdroot/LeaderF/assets/2705841/f49d66d5-fb53-45a4-958d-c7cbed631d09)
 
-In the navigation panel, type `s` to switch between unified view and side-by-side view.
+  In the navigation panel, type `s` to switch between unified view and side-by-side view.
 
-https://github.com/Yggdroot/LeaderF/assets/2705841/2548e41f-f8c3-469a-91b7-6ae04b122e26
+  https://github.com/Yggdroot/LeaderF/assets/2705841/2548e41f-f8c3-469a-91b7-6ae04b122e26
 
 
