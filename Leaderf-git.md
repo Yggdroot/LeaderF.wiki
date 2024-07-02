@@ -47,11 +47,17 @@ specific arguments:
   extra                 extra arguments of git diff
 ```
 
+* :Leaderf git diff --directly
+
+  It is the same as running `git diff` in the command line.
+
 * :Leaderf git diff
+
+  Fuzzy search a file to view the diffs.
 
 https://github.com/Yggdroot/LeaderF/assets/2705841/822a4692-9722-4523-b7dd-e6d50544d1b8
 
-You can fuzzy find a file to view the diffs. Use `:Leaderf git diff --recall` to resume the fuzzy search.  
+Use `:Leaderf git diff --recall` to resume the fuzzy search.  
 In the diff file, `]c` is used to jump to the next change, `[c` is used to jump to the previous change, `<CR>` is used to jump to the corresponding file to edit it.  
 To customize the shortcut keys, for example,
 ```vim
@@ -63,6 +69,8 @@ let g:Lf_GitKeyMap = {
 ```
 
 * :Leaderf git diff --side-by-side
+
+  Fuzzy search a file to view the diffs in a side-by-side view.
 
 https://github.com/Yggdroot/LeaderF/assets/2705841/dc3f118e-80d2-4bd3-980c-cc932071b39b
 
@@ -78,11 +86,32 @@ let g:Lf_GitKeyMap = {
 
 * :Leaderf git diff --explorer
 
+  Open an explorer tabpage to view the diffs. 
+
 https://github.com/Yggdroot/LeaderF/assets/2705841/c835a8c9-63bb-4200-8dab-2c694109e3a4
 
-![image](https://github.com/Yggdroot/LeaderF/assets/2705841/be67751c-5bc9-4280-8382-26a51b994bb8)
+Press `<F1>` for help.
+
+![image](https://github.com/Yggdroot/LeaderF/assets/2705841/0367cf25-4887-4304-99f7-f08850f6b64c)
+
+In the navigation panel, type `f` to start a fuzzy search and type `F` to resume the previous fuzzy search.
 
 https://github.com/Yggdroot/LeaderF/assets/2705841/5c88e685-0a67-4008-b57f-7cf8c384dc9e
 
+
+
+* :Leaderf git diff --explorer --unified
+
+  View the diffs in a unified view.
+
+![image](https://github.com/Yggdroot/LeaderF/assets/2705841/c176959f-2f18-4ad5-ac26-83b2c9537c1a)
+
+To highlight the line numbers, `:let g:Lf_GitHightlightLineNumber=1`
+
+![image](https://github.com/Yggdroot/LeaderF/assets/2705841/f49d66d5-fb53-45a4-958d-c7cbed631d09)
+
+In the navigation panel, type `s` to switch between unified view and side-by-side view.
+
+https://github.com/Yggdroot/LeaderF/assets/2705841/2548e41f-f8c3-469a-91b7-6ae04b122e26
 
 
