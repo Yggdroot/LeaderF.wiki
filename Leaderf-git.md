@@ -164,3 +164,5 @@ specific arguments:
                         of copy.
   extra                 extra arguments of git log
 ```
+
+### Leaderf git blame
