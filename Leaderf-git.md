@@ -49,8 +49,7 @@ specific arguments:
 
 * :Leaderf git diff
 
-
-https://github.com/Yggdroot/LeaderF/assets/2705841/4917699b-b252-457a-aa23-047e119565ab
+https://github.com/Yggdroot/LeaderF/assets/2705841/36117674-9234-4737-aa21-b7997df0285f
 
 You can fuzzy find a file to view the diffs. Use `:Leaderf git diff --recall` to resume the fuzzy search.  
 In the diff file, `]c` is used to jump to the next change, `[c` is used to jump to the previous change, `<CR>` is used to jump to the corresponding file to edit it.  
