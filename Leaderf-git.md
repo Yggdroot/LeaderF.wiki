@@ -177,10 +177,18 @@ specific arguments:
 
 * :Leaderf git log --explorer
  
-  Fuzzy search a commit and view the changes in an explorer tabpage.
+  Fuzzy search a commit and view the changes in an explorer tabpage.  
 
   https://github.com/Yggdroot/LeaderF/assets/2705841/d7168459-17f9-4af9-bf37-dc7386253f80
 
+  By default, the diff view is in `side-by-side` mode, so this command is the same as `:Leaderf git log --explorer --side-by-side`.
+  To change the default diff view mode, `let g:Lf_GitDiffViewMode = 'unified'`, now this command is the same as `:Leaderf git log --explorer --unified`.  
+
+* :Leaderf git log --explorer --unified
+
+  Fuzzy search a commit and view the changes in an explorer tabpage in unified mode.
+
+  https://github.com/Yggdroot/LeaderF/assets/2705841/59590e6d-c757-467c-9306-9a32e47d5f08
 
 
 
