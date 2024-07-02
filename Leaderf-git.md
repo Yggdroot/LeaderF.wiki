@@ -64,7 +64,7 @@ let g:Lf_GitKeyMap = {
 
 * :Leaderf git diff --side-by-side
 
-https://github.com/Yggdroot/LeaderF/assets/2705841/ddac58ce-036d-4949-9cf6-95d437e04818
+https://github.com/Yggdroot/LeaderF/assets/2705841/dc3f118e-80d2-4bd3-980c-cc932071b39b
 
 In the diff file, `]c` is used to jump to the next change, `[c` is used to jump to the previous change, `<CR>` is used to jump to the corresponding file to edit it.  
 To customize the shortcut keys, for example,
