@@ -166,3 +166,16 @@ specific arguments:
 ```
 
 ### Leaderf git blame
+
+```help
+usage: Leaderf[!] git blame [-h] [-w] [--date <format>] [--inline]
+options:
+  -h, --help            show this help message and exit
+specific arguments:
+  -w                    Ignore whitespace when comparing the parent’s version and the child’s to find
+                        where the lines came from.
+  --date <format>       Specifies the format used to output dates. .i.e, git blame --date=<format>.
+                        <format> can be one of ['relative', 'local', 'iso', 'iso-strict', 'rfc', 'short',
+                        'default']
+  --inline              Display inline git blame information.
+```
