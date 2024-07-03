@@ -220,7 +220,7 @@ specific arguments:
 
 * :Leaderf git blame
 
-* :Leaderf git blame --date <format>
+* :Leaderf git blame --date \<format>
 
 * :Leaderf git blame --inline
 
