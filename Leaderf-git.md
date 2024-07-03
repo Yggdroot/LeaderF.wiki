@@ -107,13 +107,17 @@ specific arguments:
 
   ![image](https://github.com/Yggdroot/LeaderF/assets/2705841/c176959f-2f18-4ad5-ac26-83b2c9537c1a)
 
-  To highlight the line numbers, `:let g:Lf_GitHightlightLineNumber=1`
+  To highlight the line numbers, `:let g:Lf_GitHightlightLineNumber = 1`
 
   ![image](https://github.com/Yggdroot/LeaderF/assets/2705841/f49d66d5-fb53-45a4-958d-c7cbed631d09)
 
   In the navigation panel, type `s` to switch between unified view and side-by-side view.
 
   https://github.com/Yggdroot/LeaderF/assets/2705841/2548e41f-f8c3-469a-91b7-6ae04b122e26
+
+  Select different diff algorithm:
+
+  https://github.com/Yggdroot/LeaderF/assets/2705841/97ac7ac3-b2c6-43a2-a1e1-90660a4604ac
 
 * :LeaderfGitSplitDiff
 
