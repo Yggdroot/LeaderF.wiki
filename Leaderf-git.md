@@ -98,7 +98,7 @@ specific arguments:
 
   https://github.com/Yggdroot/LeaderF/assets/2705841/5c88e685-0a67-4008-b57f-7cf8c384dc9e
 
-  By default, the diff view is in `side-by-side` mode, so this command is the same as `:Leaderf git diff --explorer --side-by-side`.
+  By default, the diff view is in `side-by-side` mode, so this command is the same as `:Leaderf git diff --explorer --side-by-side`.  
   To change the default diff view mode, `let g:Lf_GitDiffViewMode = 'unified'`, now this command is the same as `:Leaderf git diff --explorer --unified`. 
 
 * :Leaderf git diff --explorer --unified
@@ -121,7 +121,7 @@ specific arguments:
 
 * :Leaderf git diff [options] [extra ...]
 
-  `[extra ...]` is arguments supported by the native `git diff` command.  
+  `[extra ...]` is options supported by the native `git diff` command.  
   For example, `:Leaderf git diff <commit> <commit>` is equivalent to `git diff <commit> <commit>`, it's to view the changes between two arbitrary `<commit>`.  
   For a more complete list of ways to spell `<commit>`, see "[SPECIFYING REVISIONS](https://git-scm.com/docs/gitrevisions#_specifying_revisions)" section in gitrevisions(7).
 
@@ -184,7 +184,7 @@ specific arguments:
 
   https://github.com/Yggdroot/LeaderF/assets/2705841/d7168459-17f9-4af9-bf37-dc7386253f80
 
-  By default, the diff view is in `side-by-side` mode, so this command is the same as `:Leaderf git log --explorer --side-by-side`.
+  By default, the diff view is in `side-by-side` mode, so this command is the same as `:Leaderf git log --explorer --side-by-side`.  
   To change the default diff view mode, `let g:Lf_GitDiffViewMode = 'unified'`, now this command is the same as `:Leaderf git log --explorer --unified`.  
 
 * :Leaderf git log --explorer --unified
