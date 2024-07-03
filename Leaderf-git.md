@@ -121,7 +121,8 @@ specific arguments:
 
 * :LeaderfGitSplitDiff
 
-  It is a shortcut of `:Leaderf git diff --current-file --side-by-side`.
+  It is a shortcut of `:Leaderf git diff --current-file --side-by-side`.  
+  It is a bit similar to `DiffOrig`.
 
 * :Leaderf git diff [options] [extra ...]
 
