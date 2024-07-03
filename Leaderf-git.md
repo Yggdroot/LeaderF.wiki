@@ -119,7 +119,7 @@ specific arguments:
 
   It is a shortcut of `:Leaderf git diff --current-file --side-by-side`.
 
-* :Leaderf git diff [extra ...]
+* :Leaderf git diff [options] [extra ...]
 
   `[extra ...]` is arguments supported by the native `git diff` command.  
   For example, `:Leaderf git diff <commit> <commit>` is equivalent to `git diff <commit> <commit>`, it's to view the changes between two arbitrary `<commit>`.  
@@ -193,7 +193,11 @@ specific arguments:
 
   https://github.com/Yggdroot/LeaderF/assets/2705841/59590e6d-c757-467c-9306-9a32e47d5f08
 
+* :Leaderf git log [options] --current-file
 
+  Explore the revision history of current file.  
+
+  https://github.com/Yggdroot/LeaderF/assets/2705841/acd19808-db3e-4a8e-bd0f-cb6d4dfe8ada
 
 ### Leaderf git blame
 
