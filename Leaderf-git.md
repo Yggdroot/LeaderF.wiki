@@ -221,6 +221,26 @@ specific arguments:
 
 * :Leaderf git blame
 
+  Open the git blame viewer.
+
+  https://github.com/Yggdroot/LeaderF/assets/2705841/86c232d3-9343-49d7-8a3f-d2077684fd23
+
+  Once the blame panel is open, the following commands are available:
+  ```help
+  <F1>:          toggle the help
+  o:             show the details of current commit in an explorer page
+  <CR>:          show the details of current commit in an explorer page
+  <2-LeftMouse>: show the details of current commit in an explorer page
+  h:             blame the parent commit of this line
+  l:             go to the previous blame status
+  m:             show the commit message
+  p:             preview the diffs around the current line
+  q:             quit the blame window
+  ```
+  The date of each change is highlighted in colors from cold to hot, providing a visual representation of the age of the changes. Cold colors (e.g., blue) indicate older changes, while hot colors (e.g., red) indicate more recent changes. This helps you quickly identify how recent each change is.
+
+  To fully comprehend the history and context of code, it's essential to identify the initial author of a specific line rather than just the last modifier. While it is easy to determine who last modified a specific line, finding the initial author is not as straightforward in the command line. Fortunately, `Leaderf git blame` simplifies this process with the `h`, `l`, and `p` commands, allowing developers to easily trace back and identify the initial author.
+
 * :Leaderf git blame --date \<format>
 
 * :Leaderf git blame --inline
