@@ -239,7 +239,7 @@ specific arguments:
   ```
   The date of each change is highlighted in colors from cold to hot, providing a visual representation of the age of the changes. Cold colors (e.g., blue) indicate older changes, while hot colors (e.g., red) indicate more recent changes. This helps you quickly identify how recent each change is.
 
-  To fully comprehend the history and context of code, it's essential to identify the initial author of a specific line rather than just the last modifier. While it is easy to determine who last modified a specific line, finding the initial author is not as straightforward in the command line. Fortunately, `Leaderf git blame` simplifies this process with the `h`, `l`, and `p` commands, allowing developers to easily trace back and identify the initial author.
+  It is easy to determine which commit last modified a specific line. However, finding the initial commit that introduced this line is not as straightforward in the command line. Fortunately, `Leaderf git blame` simplifies this process with the `h`, `l`, and `p` commands, allowing developers to easily trace back and identify the initial commit that introduced a line, making it easier to understand the history and evolution of the codebase.
 
 * :Leaderf git blame --date \<format>
 
