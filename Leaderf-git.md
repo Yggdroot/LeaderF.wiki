@@ -223,7 +223,7 @@ specific arguments:
 
   Open the git blame viewer.
 
-  https://github.com/Yggdroot/LeaderF/assets/2705841/86c232d3-9343-49d7-8a3f-d2077684fd23
+  https://github.com/Yggdroot/LeaderF/assets/2705841/3abb7f32-ae66-4857-a36c-22288e051007
 
   Once the blame panel is open, the following commands are available:
   ```help
