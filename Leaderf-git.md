@@ -250,5 +250,11 @@ specific arguments:
 
 * :Leaderf git blame --date \<format>
 
+  Specify the date format to view the git blame infomation.  
+  The supported formats are: `relative`, `local`, `iso`, `iso-strict`, `rfc`, `short`, and `default`.  
+  The formats are the same as defined [here](https://git-scm.com/docs/git-log#Documentation/git-log.txt---dateltformatgt).
+
+  https://github.com/Yggdroot/LeaderF/assets/2705841/e3ed0e23-a17a-4438-8652-b4561bab1ae0
+
 * :Leaderf git blame --inline
 
