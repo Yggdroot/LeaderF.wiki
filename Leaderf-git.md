@@ -133,15 +133,16 @@ specific arguments:
 ### Leaderf git log
 
 ```help
-usage: Leaderf[!] git log [-h] [--current-file] [--directly | --explorer] [--position <POSITION>]
-                          [--navigation-position <POSITION>] [-s | -u] [-n <number>] [--skip <number>]
-                          [--since <date>] [--until <date>] [--author <pattern>] [--committer <pattern>]
-                          [--no-merges] [--all] [--graph] [--reverse-order] [--find-copies-harder]
-                          [extra ...]
+usage: Leaderf[!] git log [-h] [--current-file | --current-line] [--directly | --explorer]
+                          [--position <POSITION>] [--navigation-position <POSITION>] [-s | -u]
+                          [-n <number>] [--skip <number>] [--since <date>] [--until <date>]
+                          [--author <pattern>] [--committer <pattern>] [--no-merges] [--all] [--graph]
+                          [--reverse-order] [--find-copies-harder] [extra ...]
 options:
   -h, --help            show this help message and exit
 specific arguments:
   --current-file        show logs of current file
+  --current-line        show logs of current line
   --directly            output the logs directly
   --explorer            view changed files of one commit in a tree explorer
   --position <POSITION>
@@ -203,6 +204,12 @@ specific arguments:
   Explore the revision history of current file.  
 
   https://github.com/Yggdroot/LeaderF/assets/2705841/acd19808-db3e-4a8e-bd0f-cb6d4dfe8ada
+
+* :Leaderf git log [options] --current-line
+
+  Explore the revision history of current cursor line.
+
+  https://github.com/Yggdroot/LeaderF/assets/2705841/2ebf35a9-7ac4-4d3c-bc8b-45d4a0bbb431
 
 ### Leaderf git blame
 
