@@ -266,10 +266,10 @@ specific arguments:
 
   | Command                     | Decription               |
   |-----------------------------|--------------------------|
-  |LeaderfGitInlineBlameEnable: | Enable inline blame. This command is a shortcut of `:Leaderf git blame --inline`. |
-  |LeaderfGitInlineBlameDisable:| Disable inline blame.    |
-  |LeaderfGitInlineBlameToggle: | Toggle inline blame.     |
-  |LeaderfGitInlineBlameUpdate: | If the file is updated in the git repository, we need to use this command to update the inline blame.|
+  |:LeaderfGitInlineBlameEnable | Enable inline blame. This command is a shortcut of `:Leaderf git blame --inline`. |
+  |:LeaderfGitInlineBlameDisable| Disable inline blame.    |
+  |:LeaderfGitInlineBlameToggle | Toggle inline blame.     |
+  |:LeaderfGitInlineBlameUpdate | If the file is updated in the git repository, we need to use this command to update the inline blame.|
 
   By default, inline blame is not enabled, to enable it: `let g:Lf_GitInlineBlameEnable = 1`.
 
