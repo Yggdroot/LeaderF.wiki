@@ -276,7 +276,7 @@ specific arguments:
   The time format in blame information can be customized using `g:Lf_GitBlameTimeFormat`. This variable is a string that follows the same format as used 
   by [strftime()](https://man7.org/linux/man-pages/man3/strftime.3.html). For example, you can set it to '`%Y-%m-%d %H:%M:%S`'.
 
-## Leaderf git
+###  Leaderf git
 
   `:Leaderf git` opens a command panel to display a list of frequently used commands. You can perform a fuzzy search to find and execute a specific command.
 
