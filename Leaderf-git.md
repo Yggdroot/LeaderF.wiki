@@ -293,3 +293,8 @@ specific arguments:
                       \ ]
   ```
 
+## Reference
+
+[git diff](https://git-scm.com/docs/git-diff)  
+[git log](https://git-scm.com/docs/git-log)  
+[git blame](https://git-scm.com/docs/git-blame)  
