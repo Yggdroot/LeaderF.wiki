@@ -258,3 +258,20 @@ specific arguments:
 
 * :Leaderf git blame --inline
 
+  Show inline blame.
+
+  https://github.com/Yggdroot/LeaderF/assets/2705841/cad0afdb-6773-4cf0-9d81-db5464c7d3af
+
+  Some commands are provided for inline blame:
+
+  | Command                     | Decription               |
+  |-----------------------------|--------------------------|
+  |LeaderfGitInlineBlameEnable: | Enable inline blame. This command is a shortcut of `:Leaderf git blame --inline`. |
+  |LeaderfGitInlineBlameDisable:| Disable inline blame.    |
+  |LeaderfGitInlineBlameToggle: | Toggle inline blame.     |
+  |LeaderfGitInlineBlameUpdate: | If the file is updated in the git repository, we need to use this command to update the inline blame.|
+
+  By default, inline blame is not enabled, to enable it: `let g:Lf_GitInlineBlameEnable = 1`.
+
+  The time format in blame information can be customized using `g:Lf_GitBlameTimeFormat`. This variable is a string that follows the same format as used 
+  by strftime(). For example, you can set it to '`%Y-%m-%d %H:%M:%S`'.
