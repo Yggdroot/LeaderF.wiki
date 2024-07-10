@@ -274,4 +274,22 @@ specific arguments:
   By default, inline blame is not enabled, to enable it: `let g:Lf_GitInlineBlameEnable = 1`.
 
   The time format in blame information can be customized using `g:Lf_GitBlameTimeFormat`. This variable is a string that follows the same format as used 
-  by strftime(). For example, you can set it to '`%Y-%m-%d %H:%M:%S`'.
+  by [strftime()](https://man7.org/linux/man-pages/man3/strftime.3.html). For example, you can set it to '`%Y-%m-%d %H:%M:%S`'.
+
+* :Leaderf git
+
+  This command opens a command panel to display a list of frequently used commands. You can perform a fuzzy search to find and execute a specific command.
+
+  ![image](https://github.com/Yggdroot/LeaderF/assets/2705841/22a7c9b1-1fbd-490c-b3ec-1b3f016f95f4)
+
+  The commands displayed can be customized using `g:Lf_GitCommands`. For example,  
+  
+  ```vim
+  let g:Lf_GitCommands = [
+                      \ {"Leaderf git diff":                "fuzzy search and view the diffs"},
+                      \ {"Leaderf git diff --cached":       "fuzzy search and view `git diff --cached`"},
+                      \ {"Leaderf git diff HEAD":           "fuzzy search and view `git diff HEAD`"},
+                      \ {"Leaderf git diff --side-by-side": "fuzzy search and view the side-by-side diffs"},
+                      \ ]
+  ```
+
