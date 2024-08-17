@@ -245,7 +245,7 @@ noremap go :<C-U>Leaderf! rg --recall<CR>
 " search word under cursor in *.h and *.cpp files.
 noremap <Leader>a :<C-U><C-R>=printf("Leaderf! rg -e %s -g *.h -g *.cpp", expand("<cword>"))<CR>
 " the same as above
-noremap <Leader>a :<C-U><C-R>=printf("Leaderf! rg -e %s -g *.{h,cpp}", expand("<cword>"))<CR>
+noremap <Leader>a :<C-U><C-R>=printf('Leaderf! rg -e %s -g "*.{h,cpp}"', expand("<cword>"))<CR>
 
 " search word under cursor in cpp and java files.
 noremap <Leader>b :<C-U><C-R>=printf("Leaderf! rg -e %s -t cpp -t java", expand("<cword>"))<CR>
