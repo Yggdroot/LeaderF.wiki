@@ -59,6 +59,7 @@ If you compile vim manually, `--enable-pythoninterp` and/or `--enable-python3int
 * Leaderf command
 * Leaderf filetype
 * [Leaderf git](https://github.com/Yggdroot/LeaderF/wiki/Leaderf-git)
+* [Leaderf coc](https://github.com/Yggdroot/LeaderF/wiki/Leaderf-coc)
 
 ## Easy to write extensions
 * use vimL to write the extension
