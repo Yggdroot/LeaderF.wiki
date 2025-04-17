@@ -38,6 +38,7 @@ specific arguments:
   -s, --side-by-side    show diffs in a side-by-side view
   -u, --unified         show diffs in a unified view
 ```
+![Leaderf_git_status](https://github.com/user-attachments/assets/0083a1d1-73ae-46b2-8461-73b81c153db5)
 
 ### Leaderf git diff
 
