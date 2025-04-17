@@ -29,13 +29,7 @@
 ### Leaderf git status
 
 ```help
-usage: Leaderf[!] git status [-h] [--navigation-position <POSITION>] [-s | -u] [--reverse] [--stayOpen]
-                             [--input <INPUT> | --cword] [--top | --bottom | --left | --right |
-                             --belowright | --aboveleft | --fullScreen | --popup] [--nameOnly |
-                             --fullPath | --fuzzy | --regexMode] [--nowrap] [--next | --previous]
-                             [--recall] [--popup-height <POPUP_HEIGHT>] [--popup-width <POPUP_WIDTH>]
-                             [--no-sort] [--case-insensitive] [--auto-preview | --no-auto-preview]
-                             [--quick-select [<VALUE>]] [--preview-position <POSITION>]
+usage: Leaderf[!] git status [-h] [--navigation-position <POSITION>] [-s | -u]
 options:
   -h, --help            show this help message and exit
 specific arguments:
