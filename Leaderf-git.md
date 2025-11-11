@@ -26,7 +26,7 @@
 
 ## Features
 
-### Leaderf git status (Leaderf git st)
+### Leaderf git status
 
 ```help
 usage: Leaderf[!] git status [-h] [--navigation-position <POSITION>] [-s | -u]
@@ -40,7 +40,7 @@ specific arguments:
 ```
 ![Leaderf_git_status](https://github.com/user-attachments/assets/0083a1d1-73ae-46b2-8461-73b81c153db5)
 
-### Leaderf git diff (Leaderf git df)
+### Leaderf git diff
 
 ```help
 usage: Leaderf[!] git diff [-h] [--cached] [--directly | --explorer] [--position <POSITION>]
@@ -226,7 +226,7 @@ specific arguments:
 
   https://github.com/Yggdroot/LeaderF/assets/2705841/2ebf35a9-7ac4-4d3c-bc8b-45d4a0bbb431
 
-### Leaderf git blame (Leaderf git bl)
+### Leaderf git blame
 
 ```help
 usage: Leaderf[!] git blame [-h] [-w] [--date <format>] [--inline]
