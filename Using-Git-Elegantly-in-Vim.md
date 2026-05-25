@@ -14,7 +14,7 @@ Run the command above in Vim to open the following view:
 
 The screen is divided into two main panels:
 
-# Navigation Panel (Left)
+## Navigation Panel (Left)
 
 The left side is the **Navigation Panel**, which displays the output of `git status` in a tree structure, grouped by file state:
 
@@ -22,7 +22,7 @@ The left side is the **Navigation Panel**, which displays the output of `git sta
 * **Unstaged Changes**: Modified files not yet staged
 * **Untracked Files**: Files not tracked by Git
 
-# Diff View Panel (Right)
+## Diff View Panel (Right)
 
 The right side is the **Diff View Panel**, which shows detailed changes of the selected file. It supports two modes:
 
