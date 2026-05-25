@@ -112,7 +112,7 @@ To cancel the commit, simply clear the message and close the window.
 
 # Example Workflow
 
-# Scenario: Fix a bug and add a new feature
+## Scenario: Fix a bug and add a new feature
 
 1. **Check status**
 2. **Review changes**
@@ -136,7 +136,7 @@ Everything is done inside Vim without breaking context.
 
 # Why This Workflow is Better
 
-# Compared to CLI
+## Compared to CLI
 
 |Operation|CLI|LeaderF|
 |:-|:-|:-|
