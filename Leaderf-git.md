@@ -40,6 +40,8 @@ specific arguments:
 ```
 ![Leaderf_git_status](https://github.com/user-attachments/assets/0083a1d1-73ae-46b2-8461-73b81c153db5)
 
+For more information, please turn to [Using Git Elegantly in Vim](https://github.com/Yggdroot/LeaderF/wiki/Using-Git-Elegantly-in-Vim).
+
 ### Leaderf git diff
 
 ```help
